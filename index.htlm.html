@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn thi trắc nghiệm HK1 – Lớp 7</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1d2330;--mu:#667085;--bd:#dfe3ec;--ac:#3b5bdb;--ok:#2b8a3e;--okb:#e6f6ea;--no:#c92a2a;--nob:#fdeaea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171f;--card:#1e222d;--tx:#e8eaf0;--mu:#9aa3b5;--bd:#333a4a;--ac:#7c9bff;--ok:#69db7c;--okb:#173222;--no:#ff8787;--nob:#3a1d1d;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4rem;margin:.2em 0}.sub{color:var(--mu);margin:0 0 14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button,.bar button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 12px;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem}
+.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.score{margin-left:auto;font-weight:600}
+.q{font-weight:600;margin:0 0 10px}
+.o{display:block;width:100%;text-align:left;border:1px solid var(--bd);background:transparent;color:var(--tx);border-radius:8px;padding:9px 11px;margin:6px 0;cursor:pointer;font:inherit}
+.o:hover:not(:disabled){border-color:var(--ac)}
+.o.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+.o.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+.o:disabled{cursor:default}
+table{width:100%;border-collapse:collapse;font-size:.92rem}td,th{padding:6px 4px;border-bottom:1px solid var(--bd);text-align:left}
+.note{color:var(--mu);font-size:.85rem}
+</style></head><body><main>
+<h1>Ôn thi trắc nghiệm HK1 – Khối 7</h1>
+<p class="sub">THCS Giảng Võ · Năm học 2026–2027 · Bấm đáp án để xem đúng/sai ngay</p>
+<div class="tabs" id="tabs"></div><div id="app"></div>
+<p class="note">Đáp án do soạn lại từ đề cương, hãy đối chiếu với thầy cô khi còn nghi ngờ.</p>
+</main>
+<script>
+var D={
+home:{n:"Lịch thi"},
+toan:{n:"Toán",t:"23/12 · 7h45–9h15",q:[
+["Khẳng định nào đúng?",["3/2 ∉ ℚ","−3/5 ∈ ℤ","√2 ∈ I (số vô tỉ)","−6 ∈ ℕ"],2],
+["Làm tròn 3,8125 với độ chính xác 0,005:",["3,812","3,813","3,81","3,80"],2],
+["Sân hình vuông có diện tích 144 m², cạnh dài:",["12 m","36 m","72 m","144 m"],0],
+["Số nhỏ nhất trong các số −√5; −2,3; −9/4; −2,(2):",["−√5","−2,3","−9/4","−2,(2)"],1],
+["Trong các số √2; −5/9; π; √25; 1,414; −√11 có bao nhiêu số vô tỉ?",["1","2","3","4"],2],
+["Khẳng định nào đúng?",["√((−6)²) = −6","|−3,5| = −3,5","√49 = ±7","|−4/9| = 4/9"],3],
+["Tốc độ chạy: T2 6 km/45 phút; T3 5 km/30 phút; T4 9 km/1 giờ; T5 12 km/1 giờ 30 phút. Ngày nhanh nhất:",["Thứ Hai","Thứ Ba","Thứ Tư","Thứ Năm"],1],
+["Có bao nhiêu dữ liệu là số liệu: (1) tên các quận nội thành Hà Nội; (2) cân nặng (kg) HS tổ 1; (3) loại phương tiện đi học?",["0","1","2","3"],1],
+["Biểu đồ quạt: Bóng đá 42,5%, Bóng rổ 17,5%, Cầu lông 25%. Võ thuật chiếm:",["15%","25%","35%","45%"],0],
+["Theo câu trên, có 60 HS đăng ký Võ thuật. Tổng số HS đăng ký thể thao:",["300","350","400","450"],2],
+["50 HS: Phở 34%, Xôi 20%. Số HS thích Phở nhiều hơn Xôi là:",["5","6","7","9"],2],
+["ΔMNP vuông tại M có N̂ = 38°. Số đo P̂ là:",["38°","52°","62°","142°"],1],
+["ΔABC có Â = 65°, B̂ = 45°. Góc ngoài tại đỉnh C bằng:",["70°","110°","115°","135°"],1],
+["ΔABC = ΔDEF, khẳng định nào SAI?",["AB = DE","B̂ = Ê","AC = EF","Ĉ = F̂"],2],
+["ΔMNP = ΔHIK, biết MN = IK và M̂ = Î. Cách viết đúng:",["ΔMNP = ΔHIK","ΔMNP = ΔIKH","ΔMNP = ΔKIH","ΔMNP = ΔIHK"],1],
+["ΔABC và ΔMNP có AB = MN, B̂ = N̂. Thêm điều kiện nào để bằng nhau theo c–g–c?",["BC = NP","AC = MP","Â = M̂","Ĉ = P̂"],0],
+["ΔDEF và ΔHIK có DE = IH, D̂ = Ĥ. Thêm điều kiện nào để bằng nhau theo g–c–g?",["Ê = Î","EF = IK","F̂ = K̂","DF = HK"],0]]},
+van:{n:"Ngữ văn",t:"22/12 · 7h45–9h15",q:[
+["“Bà ốm” viết về đề tài gì?",["Tình bạn","Tình cảm gia đình","Tình yêu thiên nhiên","Tình thầy trò"],1],
+["Truyện kể theo ngôi nào? Tác dụng nổi bật?",["Ngôi thứ nhất – nhân vật tôi bộc lộ trực tiếp nỗi lòng","Ngôi thứ ba – người kể giấu mình, kể khách quan, linh hoạt","Ngôi thứ ba – bà nội tự kể chuyện","Kết hợp ngôi thứ nhất và thứ ba"],1],
+["Bé Loan được khắc họa chủ yếu qua phương diện nào?",["Ngoại hình và trang phục","Lời nói và quan hệ xã hội","Hành động và tâm trạng, cảm xúc","Đánh giá của hàng xóm"],2],
+["Nội dung chính của văn bản:",["Quá trình điều trị bệnh của bà","Đàn gà và khu vườn thiếu bàn tay bà","Nỗi lo lắng, tình thương, sự hiếu thảo của Loan khi bà ốm và niềm vui khi bà về","Chuyến đi thăm bà vất vả của bố mẹ"],2],
+["Bà dặn Loan điều gì khi nằm viện?",["Trông nhà, tưới cây mỗi ngày","Chăm học, cho mái mơ ăn thêm rau, nhốt riêng gà ri","Nấu cơm giúp mẹ","Viết thư cho bà mỗi ngày"],1],
+["Chi tiết Loan chọn mười quả trứng tươi nhất gửi biếu bà cho thấy:",["Hào phóng","Ngây thơ","Hiếu thảo, quan tâm đến bà","Tiết kiệm, biết tính toán"],2],
+["Loan phản ứng thế nào khi bà về?",["Đứng xa nhìn và cười khúc khích","Chạy ra ôm bà, giụi đầu vào ngực bà, khóc òa","Chạy khoe với đàn gà","Trách bà đi lâu"],1],
+["Phó từ “cũng” trong “Đến cây cối ngoài vườn cũng nhớ bà” bổ sung ý nghĩa:",["Sự tiếp diễn tương tự","Thời gian","Sự cầu khiến","Kết quả"],0]]},
+anh:{n:"Tiếng Anh",t:"22/12 · 9h55–10h55",q:[
+["Underlined part pronounced differently: ",["wanted","needed","decided","preferred"],3],
+["Underlined part pronounced differently: ",["special","television","pleasure","measure"],0],
+["Different primary stress:",["portrait","guitar","piano","composer"],0],
+["Different primary stress:",["gallery","creative","classical","festival"],1],
+["Jane is ____ weight because she eats too much junk food.",["taking up","throwing away","putting on","getting over"],2],
+["Your taste in art is quite ____ from mine.",["the same","different","similar","same as"],1],
+["Earth Song is one of the most ____ songs of Michael Jackson.",["successful","success","succeed","successfully"],0],
+["Children collect books to ____ to children in poorer areas.",["sell","help","donate","buy"],2],
+["Where did the water puppet show take ____?",["after","care","up","place"],3],
+["No one in my class is ____ beautiful ____ her.",["as – than","as – as","more – as","the – more"],1],
+["I like ____ by myself. (cook)",["cooks","cook","to cooking","cooking"],3],
+["My omelette is similar ____ the normal one.",["for","with","to","of"],2],
+["Mum told me ____ to cook it.",["what","when","how","which"],2],
+["It may give us ____ than the amount our body needs.",["calories","much calories","more calories","many calories"],2],
+["Hue cuisine is notable for its ____.",["colorful food","spicy taste","bitter taste","light flavor"],1],
+["Northern Vietnamese food is ____.",["delicious and healthy","sweet and sour","light and balanced","fatty and salty"],2],
+["Which is NOT true? ",["Food changes from region to region","Southerners dislike northern food due to its light flavor","Chili peppers and shrimp sauces are frequently used","Bun Bo Hue is typical of Central Vietnam"],1],
+["Sign: red crossed-out camera “NO PHOTOS”:",["Taking photos is encouraged","You can take photos with permission","Photography is not allowed in this area","You are allowed to take photos"],2],
+["Find the mistake: How much bowls of rice do you eat every meal?",["much","rice","eat","every meal"],0],
+["Find the mistake: After have dinner, I will go out with my friends.",["friends","with","have","go out"],2],
+["Make a sentence: The Louvre / be / world / largest / museum / Paris.",["The Louvre is the world largest museum in Paris.","The Louvre is the world’s largest museum in Paris.","The Louvre was the world largest museum in Paris.","The Louvre be the world’s largest museum at Paris."],1],
+["How much is a bag of popcorn?",["How much does a bag of popcorn?","How much is the price of popcorn?","How much does a bag of popcorn cost?","How much does the price of popcorn?"],2],
+["Mr Long wants a cold drink.",["Mr. Long would like a cold drink","Mr. Long would like drinking a cold drink","Mr. Long would like to want a cold drink","Mr. Long want to drink a cold drink"],0],
+["OPPOSITE: traditional paper → ",["ancient","old","strange","modern"],3],
+["OPPOSITE: You are putting on weight.",["having","losing","less","catching"],1],
+["Cooking class is suitable ____ beginners.",["to","with","for","at"],2]]},
+khtn:{n:"KHTN",t:"25/12 · 7h45–8h45",q:[
+["Nguyên tử X có 3 lớp electron, 2 electron lớp ngoài cùng. Vị trí, tính chất của X:",["Chu kì 3, nhóm IIA, kim loại","Chu kì 3, nhóm IA, kim loại","Chu kì 3, nhóm IIA, phi kim","Chu kì 2, nhóm IIIA, phi kim"],0],
+["Nguyên tố Y có số hiệu nguyên tử 17. Nhận xét SAI:",["Y là phi kim","Nguyên tử Y có 2 lớp electron","Lớp ngoài cùng của Y có 7 electron","Y ở ô 17, chu kì 3, nhóm VIIA"],1],
+["Z có 2 lớp e, lớp ngoài cùng 8 e; T có 3 lớp e, lớp ngoài cùng 3 e. Nhận định đúng:",["Z khí hiếm, T phi kim","Z kim loại, T phi kim","Z phi kim, T kim loại","Z khí hiếm, T kim loại"],3],
+["Biển tròn, nền xanh, chữ số trắng (30) cho biết:",["Tốc độ tối đa","Tốc độ tối thiểu","Khoảng cách tối đa giữa các xe","Khoảng cách tối thiểu giữa các xe"],1],
+["Nội dung nào KHÔNG đảm bảo an toàn giao thông?",["Giữ khoảng cách an toàn","Giảm tốc độ khi trời mưa","Tuân thủ giới hạn tốc độ","Chạy vượt tốc độ tối đa"],3],
+["Biển tròn, viền đỏ, nền trắng, “8m” cho biết:",["Tốc độ tối đa","Tốc độ tối thiểu","Khoảng cách an toàn tối đa","Khoảng cách an toàn tối thiểu"],3],
+["Trao đổi khí ở thực vật diễn ra qua quá trình nào?",["Quang hợp và thoát hơi nước","Quang hợp","Hô hấp","Quang hợp và hô hấp"],3],
+["Hai tế bào tạo thành khí khổng có hình dạng:",["Yên ngựa","Lõm hai mặt","Hạt đậu","Nhiều hình dạng"],2],
+["Thứ tự cơ quan hô hấp ở người:",["Mũi, hầu, khí quản, thanh quản, phế quản, phổi","Mũi, hầu, thanh quản, khí quản, phế quản, phổi","Mũi, hầu, phế quản, khí quản, thanh quản, phổi","Mũi, hầu, phổi, khí quản, thanh quản, phế quản"],1],
+["Chức năng của khí khổng:",["Trao đổi CO₂","Trao đổi O₂","Thoát hơi nước","Trao đổi khí và thoát hơi nước"],3]]},
+gdcd:{n:"GDCD",t:"21/12 · 7h30–8h15",q:[
+["Điều nào KHÔNG phải ý nghĩa của giữ chữ tín?",["Có được niềm tin từ người khác","Nhận được sự hợp tác tích cực","Xây dựng tinh thần đoàn kết","Làm cuộc sống bị bó buộc theo khuôn mẫu"],3],
+["Di sản nào là di sản văn hóa phi vật thể?",["Lễ cấp sắc của dân tộc Dao","Thành nhà Hồ","Thánh địa Mỹ Sơn","Dinh Độc Lập"],0]]},
+cn:{n:"Công nghệ",t:"18/12 · 15h45–16h30",q:[
+["Cây con tạo ra bằng nhân giống vô tính có đặc điểm:",["Giống cây mẹ","Tốt hơn cây mẹ","Không tốt bằng cây mẹ","Mang đặc điểm cả bố và mẹ"],0],
+["Cắt bớt phiến lá của cành giâm nhằm:",["Tăng quang hợp","Kích thích ra lá mới","Cành nhanh ra rễ","Hạn chế thoát hơi nước"],3],
+["Cây cam quả ngon nhưng sinh trưởng kém, muốn kết hợp với gốc có bộ rễ khỏe:",["Ghép cành","Giâm cành","Nuôi cấy mô","Chiết cành"],0],
+["Nhân giống vô tính hoa lan số lượng lớn thường dùng:",["Ghép cành","Giâm cành","Nuôi cấy mô","Chiết cành"],2],
+["Nhân giống vô tính tạo cây con từ bộ phận nào của cây mẹ?",["Hạt, cành, lá","Quả, chồi, rễ","Lá, rễ, hạt","Lá, thân, rễ"],3],
+["“Chọn cành bánh tẻ, nhúng gốc vào dung dịch kích thích ra rễ, cắm xuống đất ẩm” là:",["Ghép cành","Giâm cành","Nuôi cấy mô","Chiết cành"],1],
+["Cách thu hoạch cam phù hợp hơn:",["Dùng kéo cắt cuống, thao tác nhẹ","Đập mạnh vào cành","Rung cây thật mạnh","Kéo mạnh từng quả"],0],
+["Thu hoạch rau tươi lâu nên vào lúc:",["Giữa trưa nắng","Sáng sớm hoặc chiều mát","Trời nắng gắt","Bất cứ lúc nào"],1],
+["Vì sao lúa cần phơi/sấy trước khi bảo quản lâu?",["Hạn chế nấm mốc, hư hỏng","Hạt to hơn","Tăng khả năng nảy mầm","Hạt màu đẹp hơn"],0],
+["Thu hoạch khoai lang phù hợp nhất:",["Hái","Nhổ","Đào","Cắt"],2]]},
+su:{n:"Sử – Địa",t:"23/12 · 9h55–10h55",q:[]},
+tin:{n:"Tin học",t:"Chưa có lịch",q:[]}
+};
+var cur="home",done={},sc={};
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function tabs(){var h="";for(var k in D)h+='<button class="'+(k==cur?"on":"")+'" onclick="go(\''+k+'\')">'+D[k].n+"</button>";document.getElementById("tabs").innerHTML=h}
+function go(k){cur=k;tabs();render()}
+function pick(k,i,j){var s=sc[k]=sc[k]||{};if(s[i]!==undefined)return;s[i]=j;render(true)}
+function reset(){sc[cur]={};render()}
+function render(keep){
+var y=window.scrollY,a=document.getElementById("app"),d=D[cur],h="";
+if(cur=="home"){h='<div class="card"><table><tr><th>Môn</th><th>Ngày thi · Giờ</th></tr>';
+for(var k in D)if(k!="home")h+="<tr><td>"+D[k].n+"</td><td>"+D[k].t+"</td></tr>";
+h+='</table></div><p class="note">Chọn một môn ở trên để luyện câu hỏi minh họa từ đề cương.</p>'}
+else if(!d.q.length){h='<div class="card"><b>'+d.n+'</b><p>Đề cương chỉ nêu giới hạn kiến thức, chưa có câu hỏi trắc nghiệm mẫu nên chưa có bài luyện. Bạn gửi thêm câu hỏi (SGK, SBT) mình sẽ thêm vào.</p></div>'}
+else{var s=sc[cur]||{},n=0,r=0;d.q.forEach(function(q,i){if(s[i]!==undefined){n++;if(s[i]==q[2])r++}});
+h='<div class="bar"><button onclick="reset()">Làm lại</button><span class="note">'+d.t+'</span><span class="score">Đúng '+r+"/"+n+" · Tổng "+d.q.length+"</span></div>";
+d.q.forEach(function(q,i){h+='<div class="card"><p class="q">Câu '+(i+1)+". "+esc(q[0])+"</p>";
+q[1].forEach(function(o,j){var c="",dis=s[i]!==undefined?" disabled":"";
+if(s[i]!==undefined){if(j==q[2])c=" ok";else if(j==s[i])c=" no"}
+h+='<button class="o'+c+'"'+dis+' onclick="pick(\''+cur+"',"+i+","+j+')">'+"ABCD"[j]+". "+esc(o)+"</button>"});h+="</div>"});
+if(n==d.q.length)h+='<div class="card"><b>Hoàn thành!</b> Điểm: '+r+"/"+n+" ("+Math.round(r/n*100)+"%)</div>"}
+a.innerHTML=h;if(keep)window.scrollTo(0,y)}
+tabs();render();
+</script></body></html>
